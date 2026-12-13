@@ -22,8 +22,8 @@ export const NICKNAME_TOOLS: IBaseModeTool[] = [
         link: 'https://whatsmyname.app/'
     },
     {
-        name: 'Usersearch',
-        link: 'https://usersearch.org/'
+        name: 'UserSearch',
+        link: 'https://usersearch.com/'
     },
     {
         name: 'Thatsthem',
